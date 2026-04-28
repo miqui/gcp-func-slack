@@ -1,0 +1,9 @@
+functions-framework==3.*
+requests==2.*
+# Development & Testing
+pytest==8.*
+pytest-mock==3.*
+mypy==1.*
+types-requests==2.*
+black==24.*
+ruff==0.*
